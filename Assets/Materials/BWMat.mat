@@ -59,7 +59,7 @@ Material:
     - _CastShadows: 1
     - _Cull: 2
     - _Density: 0.227
-    - _DotDensity: 30
+    - _DotDensity: 100
     - _DstBlend: 0
     - _MainColor: 0
     - _QueueControl: 0
@@ -71,6 +71,7 @@ Material:
     - _ShadowStep: 0.79
     - _SrcBlend: 1
     - _Surface: 0
+    - _UseScreenSpaceDots: 0
     - _ZTest: 4
     - _ZWrite: 1
     - _ZWriteControl: 0
