@@ -2,7 +2,7 @@
 BlackWhiteStylization ShaderGraph by Unity
 
 # Unity Version & Package Requirements
-- Unity 2022.3.28f1 or later (tested on 2022.3.62f3)
+- Unity 2022.3.62f3 or later
 - Universal Render Pipeline (`com.unity.render-pipelines.universal`)
 - Input System (`com.unity.inputsystem` 1.19.0, Active Input Handling set to **Input System Package (New)**)
 
